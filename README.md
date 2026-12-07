@@ -11,7 +11,7 @@ I build software products and the engineering infrastructure that supports them,
 | **[NuLang](https://github.com/nulang-org/nulang)** | Actor-oriented programming language and runtime for resilient distributed systems. |
 | **[Dev Plane](https://github.com/dporkka/dev-plane)** | Software Factory control plane for task orchestration, isolated execution, testing and release qualification. |
 | **[AgentVault](https://github.com/dporkka/agentvault)** | Local-first knowledge infrastructure for notes, decisions, research and agent-readable context. |
-| **[Nuggit](https://github.com/dporkka/nuggit)** | Git forge and source-control infrastructure. |
+| **[Nuggit](https://github.com/dporkka/nuggit)** | Fork of [walgit](https://github.com/tobi/walgit), exploring Git forge and object-storage-backed source control. |
 | **[NuLang Cloud](https://nulang.cloud)** | Application hosting and deployment platform. |
 
 ## Products & applications
@@ -22,7 +22,7 @@ I build software products and the engineering infrastructure that supports them,
 | **[Boardzie](https://www.boardzie.com)** | Geospatial marketplace for outdoor advertising inventory. |
 | **[Websyt.dev](https://websyt.dev)** | Website performance, accessibility and technical auditing. |
 | **Hard Find** | Product discovery, commerce intelligence and opportunity monitoring. |
-| **Syntyr** | CSS-first design system and application development tooling. |
+| **[Syntyr CSS](https://github.com/dporkka/syntyr-css)** | CSS-first design system and application development tooling. |
 | **NuDecision** | Deterministic decision engines and resource governance. |
 | **NuOS** | Research into portable execution and operating system infrastructure. |
 | **Chatudo** | Conversational AI and workspace software. |
