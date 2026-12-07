@@ -1,60 +1,45 @@
-<h1 align="center">Hi, I'm David</h1>
+# David Porkka
 
-<p align="center">
-  <strong>Senior Software Engineer · Distributed Systems · AI Infrastructure · Geospatial</strong>
-</p>
+**Software Engineer & Technical Founder · Distributed Systems · AI Infrastructure · Geospatial Software**
 
----
+I build software products and the engineering infrastructure that supports them, from vertical SaaS and marketplaces to programming languages, distributed runtimes and AI-assisted software delivery.
 
-<div align="center">
-  
-### Languages & Tools
+## Developer infrastructure & public repositories
 
-[![Go](https://img.shields.io/badge/Go-007d9c?style=flat&logo=go&logoColor=white)](https://go.dev)
-[![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)](https://rust-lang.org)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat&logo=typescript&logoColor=white)](https://typescriptlang.org)
-[![Python](https://img.shields.io/badge/Python-ffd343?style=flat&logo=python&logoColor=white)](https://python.org)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)](https://postgresql.org)
-[![SQLite](https://img.shields.io/badge/SQLite-044a64?style=flat&logo=sqlite&logoColor=#044a64)](https://sqlite.org)
-
-</div>
-  
----
-
-<div align="center">
-
-### Open Source Projects
-
-| Project | Description |
+| Project | Focus |
 |---|---|
-| **[Nulang](https://github.com/dporkka/nulang)** | Actor language and runtime for building resilient distributed software systems |
-| **[Agentvault](https://github.com/dporkka/agentvault)** | Local-first knowledge OS for notes, decisions, research, and agent-readable context |
-| **[Dev Plane](https://github.com/dporkka/dev-plane)** | Takes tasks from prompts, issues, Slack and turns them into branches, PRs, and releases |
+| **[NuLang](https://github.com/nulang-org/nulang)** | Actor-oriented programming language and runtime for resilient distributed systems. |
+| **[Dev Plane](https://github.com/dporkka/dev-plane)** | Software Factory control plane for task orchestration, isolated execution, testing and release qualification. |
+| **[AgentVault](https://github.com/dporkka/agentvault)** | Local-first knowledge infrastructure for notes, decisions, research and agent-readable context. |
+| **[Nuggit](https://github.com/dporkka/nuggit)** | Git forge and source-control infrastructure. |
+| **[NuLang Cloud](https://nulang.cloud)** | Application hosting and deployment platform. |
 
-</div>
+## Products & applications
 
----
-
-<div align="center">
-
-### Other Projects
-
-| Project | Description |
+| Project | Focus |
 |---|---|
-| **[Nulang.Cloud](https://nulang.cloud)** | Cloud platform for hosting and deploying Nulang applications and other software |
-| **[Boardzie](https://www.boardzie.com)** | The Zillow of billboards that lists over 100,000 billboards in the United States |
-| **[SignValue Map](https://map.signvalue.com)** | Inventory map developed for one of the largest U.S. outdoor advertising brokers  |
-| **[Tramote](https://capeverde.tramote.com/)** | Website and lead generation system built for a multi-billion dollar real estate company |
-| **[Dev Coach](https://build.davidporkka.com)** | Turn vague software ideas into complete architecture plans |
+| **[Adacavo](https://adacavo.com)** | CRM and ERP for out-of-home advertising, including inventory, proposals, campaigns and billing. |
+| **[Boardzie](https://www.boardzie.com)** | Geospatial marketplace for outdoor advertising inventory. |
+| **[Websyt.dev](https://websyt.dev)** | Website performance, accessibility and technical auditing. |
+| **Hard Find** | Product discovery, commerce intelligence and opportunity monitoring. |
+| **Syntyr** | CSS-first design system and application development tooling. |
+| **NuDecision** | Deterministic decision engines and resource governance. |
+| **NuOS** | Research into portable execution and operating system infrastructure. |
+| **Chatudo** | Conversational AI and workspace software. |
+| **PropertyAnalyticsPro** | Real estate discovery and analytics. |
 
-</div>
+## Selected client work
+
+| Project | Focus |
+|---|---|
+| **[SignValue Map](https://map.signvalue.com)** | Geospatial outdoor advertising inventory. |
+| **[Tramote](https://capeverde.tramote.com/)** | Real estate website and lead generation. |
+| **[Dev Coach](https://build.davidporkka.com)** | Software architecture planning. |
+
+## Languages & tools
+
+Go · Rust · TypeScript · Python · SQL · React · PostgreSQL / PostGIS · SQLite · Redis · Linux · OCI containers · Cloudflare
 
 ---
 
-<div align="center">
-  
-### Get in Touch
-
-🔗 [LinkedIn](https://www.linkedin.com/in/david-porkka/) &nbsp; 💻 [GitHub](https://github.com/dporkka) &nbsp; 🌐 [Website](https://www.davidporkka.com) &nbsp; 📄 [Resume](https://davidporkka.com/resume)
-
-</div>
+[Website](https://www.davidporkka.com) · [LinkedIn](https://www.linkedin.com/in/david-porkka/) · [Resume](https://davidporkka.com/resume)
